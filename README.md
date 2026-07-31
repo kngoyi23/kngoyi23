@@ -1,0 +1,119 @@
+# Hi, I'm Kabeya Ngoyi 👋
+
+🎓 Computer Science Graduate from Concordia University  
+💻 Full-Stack Developer passionate about building scalable applications 
+and solving complex problems  
+
+📍 Montreal, Quebec, Canada  
+
+I enjoy designing software that combines clean architecture, 
+efficient algorithms, and user-focused experiences. 
+My projects include full-stack web applications, custom data structures, 
+REST APIs, database-driven systems, and concurrent programming solutions.
+
+---
+
+## 🚀 Featured Projects
+
+### 📱 KN Telecom Services — Full-Stack Web Application
+
+A complete telecommunications customer portal built from the ground up.
+
+**Technologies:**
+- React
+- React Router
+- Node.js
+- Express.js
+- MySQL
+- REST APIs
+
+**Highlights:**
+- Developed a full-stack customer management platform
+- Built a React single-page application with reusable components
+- Implemented user authentication and account management
+- Designed RESTful APIs for services, purchases, and customer workflows
+- Created a relational MySQL database architecture
+- Added shopping cart functionality for telecom products and services
+
+🔗 Repository:
+https://github.com/kngoyi23/KN-Telecom
+
+---
+
+### ⚡ Smart Heap — Custom Java Data Structures Library
+
+A custom implementation of a binary heap data structure developed 
+without Java's built-in `PriorityQueue`.
+
+**Technologies:**
+- Java
+- Object-Oriented Programming
+- Data Structures & Algorithms
+
+**Highlights:**
+- Supports both Min-Heap and Max-Heap configurations
+- Implemented heapify-up and heapify-down operations
+- Added insertion, deletion, replacement, and merging operations
+- Designed custom Entry objects for priority-value management
+- Built an interactive console application for heap visualization and management
+
+🔗 Repository:
+https://github.com/kngoyi23/Smart_Heap_Java
+
+---
+
+## 🛠️ Technical Skills
+
+### Languages
+Java • JavaScript • Python • C++ • SQL
+
+### Frontend
+React • React Router • HTML5 • CSS3 • Axios • Vite
+
+### Backend
+Node.js • Express.js • REST APIs
+
+### Database
+MySQL • Relational Database Design
+
+### Tools
+Git • GitHub • npm • VS Code • IntelliJ IDEA • Eclipse • Linux
+
+### Computer Science Concepts
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Database Design
+- Software Engineering Principles
+- Multithreading & Synchronization
+- Concurrent Programming
+
+---
+
+## 💡 What I Like Building
+
+- Full-stack web applications
+- Backend systems and APIs
+- Data structures and algorithms
+- Efficient and maintainable software architectures
+- Applications that solve real-world problems
+
+---
+
+## 📫 Let's Connect
+
+LinkedIn:
+https://linkedin.com/in/kabeya-ngoyi-b7b9aa3a1
+
+GitHub:
+https://github.com/kngoyi23
+
+Email:
+kngoyi_05@hotmail.com
+
+---
+
+## ⚡ Fun Facts
+
+🏀 Community basketball coach  
+🌎 Fluent in English and French  
+☕ Always learning new technologies and improving my engineering skills
