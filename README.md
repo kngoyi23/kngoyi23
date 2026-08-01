@@ -1,6 +1,6 @@
 # Hi, I'm Kabeya Ngoyi 👋
 
-🎓 Computer Science Graduate from Concordia University  
+🎓 Software Engineer Graduate from Concordia University  
 💻 Full-Stack Developer passionate about building scalable applications 
 and solving complex problems  
 
