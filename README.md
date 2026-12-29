@@ -29,7 +29,7 @@ A 2D Python simulation featuring self-driving vehicles, obstacle avoidance, and 
 - Implemented rule-based autonomous navigation using three virtual road sensors per vehicle
 - Designed curved lane-change paths to avoid road boundaries, trees, and rocks
 - Developed pixel-mask collision detection, spin animations, and a three-life elimination system
-- Used ChatGPT, GitHub Copilot, and OpenAI Codex to support coding and debugging
+- Used GitHub Copilot and OpenAI Codex to support coding and debugging
 
 🔗 Repository:
 https://github.com/kngoyi23/Kay_Car_Game
