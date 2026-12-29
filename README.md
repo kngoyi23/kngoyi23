@@ -15,6 +15,27 @@ REST APIs, database-driven systems, and concurrent programming solutions.
 
 ## 🚀 Featured Projects
 
+### 🚗 Kay Car Game — Autonomous Driving Simulation
+
+A 2D Python simulation featuring self-driving vehicles, obstacle avoidance, and police pursuit mechanics on a custom two-lane track.
+
+**Technologies:**
+- Python
+- Pygame
+- Object-Oriented Programming
+- Vector Mathematics
+
+**Highlights:**
+- Implemented rule-based autonomous navigation using three virtual road sensors per vehicle
+- Designed curved lane-change paths to avoid road boundaries, trees, and rocks
+- Developed pixel-mask collision detection, spin animations, and a three-life elimination system
+- Used ChatGPT, GitHub Copilot, and OpenAI Codex to support coding and debugging
+
+🔗 Repository:
+https://github.com/kngoyi23/Kay_Car_Game
+
+---
+
 ### 📱 KN Telecom Services — Full-Stack Web Application
 
 A complete telecommunications customer portal built from the ground up.
