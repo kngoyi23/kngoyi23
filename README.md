@@ -19,6 +19,8 @@ REST APIs, database-driven systems, and concurrent programming solutions.
 
 A 2D Python simulation featuring self-driving vehicles, obstacle avoidance, and police pursuit mechanics on a custom two-lane track.
 
+**Video demos:** [▶ Part 1 (3:59)](https://youtu.be/gJgbexZxYLs) · [▶ Part 2 (1:05)](https://youtu.be/L2RdvUEkbiQ)
+
 **Technologies:**
 - Python
 - Pygame
@@ -39,6 +41,8 @@ https://github.com/kngoyi23/Kay_Car_Game
 ### 📱 KN Telecom Services — Full-Stack Web Application
 
 A complete telecommunications customer portal built from the ground up.
+
+**Video demos:** [▶ Part 1 (3:45)](https://youtu.be/uD2I_-cMg9o) · [▶ Part 2 (2:49)](https://youtu.be/dPQyqXxS_b8)
 
 **Technologies:**
 - React
